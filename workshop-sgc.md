@@ -344,7 +344,7 @@ git push origin feature/pomodoro
 その後、適切なコミットメッセージでコミットいただき、リモートブランチに変更をPushしてください。
 ```
 
-![MCP による Git ワークフロー](github-copilot-workshop/img/mcp-git-workflow.png)
+![CopilotによるGitワークフロー](github-copilot-workshop/img/mcp-git-workflow.png)
 
 #### 【オプション】MCP サーバーによる GitHub Issues の自動起票
 
