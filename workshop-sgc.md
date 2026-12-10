@@ -458,7 +458,14 @@ Copilot Code Reviewの結果を閲覧しましょう。Copilotは以下のよう
 
 ![](https://gyazo.com/5b849a3a8ccf451a93fbab7fe9d1fc2d.png)
 
-改めて、テストサーバーを起動して、ちゃんと動くか確認してみましょう。
+PRをマージしたらCodespacesに戻り、`main` ブランチを最新の状態にしてから動作確認します。ターミナルで次を実行してください。
+
+```shell
+git switch main
+git pull --ff-only origin main
+```
+
+その後、テストサーバーを起動して、アプリケーションが正しく動作するか確認しましょう。
 
 ## Copilot Cloud Agentによる追加機能開発 (オプション)
 Duration: 20
