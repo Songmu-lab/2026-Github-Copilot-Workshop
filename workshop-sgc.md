@@ -222,7 +222,7 @@ plan.mdのステップ1を実装してください。その際、すでにこの
 ブラウザで動作確認したいです。
 ```
 
-Copilotがlocalhostでアプリケーションを起動してくれます。Codespaces環境ではPort Forwarding機能を使って自動的に動作確認のための一時的なURLを生成してくれます。エディタ下部のアンテナアイコンからFowardingの状況を確認できます。
+Copilotがlocalhostでアプリケーションを起動してくれます。Codespaces環境ではPort Forwarding機能を使って自動的に動作確認のための一時的なURLを生成してくれます。エディタ下部のアンテナアイコンからForwardingの状況を確認できます。
 
 ![](https://i.gyazo.com/7ba099e6ded9d393a99484a940a6491f.png)
 
@@ -340,7 +340,7 @@ git push origin feature/pomodoro
 
 ```
 機能の作成が完了したので、コードの差分をgitのステージングにあげてください。  
-その後、適切なコミットメッセージでコミットいただき、リモートブランチに変更をPushしてください。
+その後、適切なコミットメッセージでコミットし、リモートブランチに変更をPushしてください。
 ```
 
 ![CopilotによるGitワークフロー](github-copilot-workshop/img/mcp-git-workflow.png)
@@ -428,7 +428,7 @@ Copilot Code Reviewの結果を閲覧しましょう。Copilotは以下のよう
 
 ![](https://i.gyazo.com/f0eaa5c3a88556b78d75a9bb134413a9.png)
 
-単純な修正であればコメント上に "Suggested changeset" として提案されるので、"Commit suggestion" をクリックして修正と取り込めます。複雑な変更の場合でも "Fix with Copilot" をクリックすれば、Cloud Agentのセッションが起動して自動的にコードの修正を行い、変更をPull Requestにコミットしてくれます。
+単純な修正であればコメント上に "Suggested changeset" として提案されるので、"Commit suggestion" をクリックして修正を取り込めます。複雑な変更の場合でも "Fix with Copilot" をクリックすれば、Cloud Agentのセッションが起動して自動的にコードの修正を行い、変更をPull Requestにコミットしてくれます。
 
 ## Pull requestのマージと動作確認
 
