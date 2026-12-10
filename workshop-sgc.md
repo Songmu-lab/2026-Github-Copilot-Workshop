@@ -270,15 +270,20 @@ Duration: 10
 
 残りの機能も同様にステップごとに進めて行けば良いわけですが、残りを一気に実装してみましょう。
 
-ここでは、長いタスクを自律的に進めるAutopilotを使います。Autopilotでは、Copilotがファイルの作成・編集やコマンドの実行を、都度の確認なしで進めることがあります。
+ここからは、長いタスクを自律的に進めるAutopilotモードを使います。Autopilotモードは、Copilotがファイルの作成・編集やコマンドの実行を、都度の確認なしで進めてくれます。
 
-チャット入力欄の権限設定（Permission Level）を **Autopilot** に変更してください。すでにAutopilotになっている場合はそのまま進みます。Autopilotを選択できない場合は、組織の設定で制限されている可能性があるため、講師に確認してください。
 
-![](https://gyazo.com/cbb20b0059e5ad9ac5e5490a06f7c2ea.png)
+チャット欄の動作モードを **Autopilot** に変更してください。Autopilotを選択できない場合は、組織の設定で制限されている可能性があるため、講師に確認してください。
+
+![](https://i.gyazo.com/e30a9d89e618dc6473bb1470a2d95ce3.png)
+
+また、Permission levelも **Allow all** に変更してください。これにより、Copilotがファイルの変更やコマンドの実行を確認なしで進められます。
+
+![](https://i.gyazo.com/9e98f5cec8b97f8d6dac699038fc03b5.png)
 
 有効化の確認や警告が表示された場合は、内容を確認してから進めてください。
 
-![](https://i.gyazo.com/bcf8c65ae1bd0e6fc6f89ca45bb27501.png)
+![](https://i.gyazo.com/90c7a168d07d9031a5a797062bb09a83.png)
 
 設定が終わったら、次のように指示してみましょう。
 
