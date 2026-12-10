@@ -97,15 +97,26 @@
 
       </google-codelab-step>
     
-      <google-codelab-step label="ポモドーロタイマーの設計を考える" duration="10">
-        <p>まず、いきなり実装を始めるのではなく、どういった方針・設計で進めるかをCopilotに相談してみましょう。ここから先は、Agentモードで進めていきます。Copilot Chatには&#34;Agent&#34;, &#34;Ask&#34;, &#34;Plan&#34; という3つのモードがありますが、デフォルトではAgentモードになっています。</p>
-<p class="image-container"><img alt="エージェントモード選択" src="../../img/f8768458a08951e1.png"></p>
-<p>Agentモードとは別に、ファイル変更やコマンド実行の確認方法を決める権限レベルがあります。初期値はVS Codeのバージョンや組織の設定によって異なり、Autopilotになっている場合もあります。前半は実行前に確認しながら進めるため、チャット入力欄の権限設定（Permission Level）で <strong>Default Approvals</strong> を選択してください。</p>
-<p>また、LLMの選択については今回は自動的に適したモデルを選択するAutoモードで進めていきます。Autoモードでは、タスクの内容や複雑さに応じて、最適なモデルが自動的に選択されます。</p>
-<p class="image-container"><img src="../../img/d5715629f0c55906.png"></p>
-<aside class="special"><p><strong>Planモード</strong>: 今回のように方針や設計を相談する際にはPlanモードも有効です。Planモードはファイルの変更を一切行わず、ユーザーがCopilotと相談しながら、実装プランを作成します。複雑なタスクを分解し、Agentが順序立てて実装するための計画を立案してくれます。今回は方針をファイルに都度記録しながら進めるため、Agentモードで進めていきますが、Planモードもぜひ試してみてください。</p>
+      <google-codelab-step label="Copilot Chatの環境設定" duration="5">
+        <p>まず、いきなり実装を始めるのではなく、どういった方針・設計で進めるかをCopilotに相談してみましょう。まずチャットで相談するために、Copilot Chatの環境を確認しましょう。</p>
+<h2 is-upgraded>ハーネスをCopilotハーネスに設定する</h2>
+<p>チャットウィンドウの左下のハーネス選択から、&#34;Copilot&#34; ハーネスを選択します。Copilotハーネスは最新のGitHub Copilot機能を利用するためのハーネスです。</p>
+<p class="image-container"><img src="../../img/e2af002b891dab9b.png"></p>
+<h2 is-upgraded>Agentの動作モード</h2>
+<p>Agentの動作モードには、&#34;Interactive&#34;, &#34;Plan&#34;, &#34;Autopilot&#34; の3つのモードがあり、デフォルトではInteractiveモードで、今回はまずそれを選択して下さい。</p>
+<p class="image-container"><img src="../../img/17dbfa27f680b1c.png"></p>
+<p>動作モードとは別に、ファイル変更やコマンド実行の確認方式を決めるPermission Levelを設定しましょう。ここでは、<strong>Assisted permissions</strong> を選択してください。これはファイル変更やコマンド実行の前に、Copilotが常に確認を求める Manual permissionsとは違い、それらの操作に前にCopilotが事前に判断し、必要に応じてユーザーに確認を求める設定です。これは、判断疲れによる見過ごしを防ぐためにCopilotが「アシスト」してくれる設定です。</p>
+<p class="image-container"><img src="../../img/dd43f46f9d0d246e.png"></p>
+<p>また、LLMの選択については今回は自動的に適したモデルを選択するCopilot Fusionで進めていきます。Copilot Fusionは、タスクの内容や複雑さに応じて、最適なモデルが自動的に選択されます。</p>
+<p class="image-container"><img src="../../img/478ccc26b5869aa4.png"></p>
+<aside class="special"><p><strong>Planモード</strong>: 今回のように方針や設計を相談する際にはPlanモードも有効です。Planモードはファイルの変更を一切行わず、ユーザーがCopilotと相談しながら、実装プランを作成します。複雑なタスクを分解し、Agentが順序立てて実装するための計画を立案してくれます。今回は方針をファイルに都度記録しながら進めるため、Interactiveモードで進めていきますが、Planモードもぜひ試してみてください。</p>
 </aside>
-<h2 is-upgraded>設計の相談</h2>
+
+
+      </google-codelab-step>
+    
+      <google-codelab-step label="ポモドーロタイマーの設計を考える" duration="10">
+        <h2 is-upgraded>設計の相談</h2>
 <p>今回のようにUIを持ったWebアプリケーションを作成するにあたっては、UIイメージの画像をCopilotにコンテキストとして渡して理解してもらいましょう。</p>
 <p>前ページのUIイメージはリポジトリの <code>pomodoro/pomodoro.png</code> に保存されています。チャット欄の <code>Add Context</code> をクリックし、「Files &amp; Folders...」を選択します。そして、UIイメージの画像を選択しましょう。</p>
 <p class="image-container"><img src="../../img/d09083a073e995a9.png"></p>
@@ -135,7 +146,7 @@
 <pre><code>このポモドーロタイマーアプリケーションを作成するにあたって、実装する必要のある機能を洗い出してください。
 </code></pre>
 <p class="image-container"><img alt="機能一覧の検討" src="../../img/8e24c2d7e6a91e1b.png"></p>
-<p class="image-container"><img alt="機能洗い出しの例" src="../../img/20a6ec3e5b2f7c50.png"></p>
+<p class="image-container"><img src="../../img/ec63a57b198c7c3b.png"></p>
 <p>この内容もCopilotとのチャットを通して、改善していきましょう。内容が固まったら、アーキテクチャの時と同様にこの内容も <code>features.md</code> というファイルにまとめて保存しておきましょう。</p>
 <pre><code>ありがとうございます。その内容で良さそうなので、実装する必要のある機能一覧をfeatures.mdというファイルに書いてください。
 </code></pre>
@@ -155,8 +166,8 @@
 <p>実装を始める前に、作業用のブランチを作成しましょう。 <code>git switch -c feature/pomodoro</code> としても良いのですが、ここではCopilotに作ってもらいましょう。</p>
 <pre><code>実装を進めたいので、作業用のブランチを作成してください。ブランチ名は feature/pomodoro としてください。
 </code></pre>
-<p>Default Approvalsでは、Copilotがコマンドの実行前に許可を求めることがあります。確認が表示されたら内容を確認し、問題がなければ &#34;Allow&#34; をクリックします。</p>
-<p class="image-container"><img src="../../img/b83218cbefc98d97.png"></p>
+<p>Copilotがコマンドの実行前に許可を求めることがあります。確認が表示されたら内容を確認し、問題がなければ &#34;Allow Once&#34; をクリックします。</p>
+<p class="image-container"><img src="../../img/42660b49edc2b0f1.png"></p>
 <h2 is-upgraded>2. プロジェクト構成の準備</h2>
 <p>作成した設計と実装計画をもとに、ステップ1に進みます。<code>pomodoro.png</code>、<code>architecture.md</code>、<code>plan.md</code> を添付して、次のようにCopilotに指示してみましょう。</p>
 <pre><code>plan.mdのステップ1を実装してください。その際、すでにこのプロジェクトにあるファイルを別のディレクトリに移動する必要があれば、その作業も実行してください。もし追加で考慮が必要なことがあれば、私に質問してください。
@@ -170,13 +181,15 @@
 <li><strong>基本ファイル</strong>：必要な基本ファイル（<code>main.go</code>、HTML テンプレート、CSS ファイルなど）が作成されているか</li>
 <li><strong>動作確認</strong>：簡単な動作テストを行って、エラーが発生していないか</li>
 </ol>
-<p>動作確認環境はCopilotが自動的に開いてくれることもありますが、わからない場合は次のように聞いてみましょう。</p>
+<p>動作確認環境はCopilotが自動的に開こうとしてくれる場合もありますが、自動で起動されなかった場合は次のように聞いてみましょう。</p>
 <pre><code>ブラウザで動作確認したいです。
 </code></pre>
-<p>Copilotがlocalhostでアプリケーションを起動してくれます。Codespaces環境ではPort Forwarding機能を使って自動的に動作確認のための一時的なURLを生成してくれます。エディタ下部のアンテナアイコンからForwardingの状況を確認できます。</p>
+<p>Copilotがlocalhostでアプリケーションを起動してくれます。この時、以下のようなダイアログが表示されるので「ブラウザーで開く」を選択して下さい。</p>
+<p class="image-container"><img src="../../img/5b706ddca0df336d.png"></p>
+<p>Codespaces環境ではPort Forwarding機能を使って自動的に動作確認のための一時的なURLを生成してくれます。エディタ下部のアンテナアイコンからForwardingの状況を確認できます。</p>
 <p class="image-container"><img src="../../img/6da23b52a2ef9035.png"></p>
 <p>以下が、私の場合のステップ1の実装結果です。この段階でどのようなアプリケーションになっているかは人によって異なるでしょう。</p>
-<p class="image-container"><img src="../../img/6fc8728411c435bc.png"></p>
+<p class="image-container"><img src="../../img/e130070a52835f85.png"></p>
 
 
       </google-codelab-step>
@@ -197,11 +210,13 @@
     
       <google-codelab-step label="残りの機能をAutopilotで実装しよう" duration="10">
         <p>残りの機能も同様にステップごとに進めて行けば良いわけですが、残りを一気に実装してみましょう。</p>
-<p>ここでは、長いタスクを自律的に進めるAutopilotを使います。Autopilotでは、Copilotがファイルの作成・編集やコマンドの実行を、都度の確認なしで進めることがあります。</p>
-<p>チャット入力欄の権限設定（Permission Level）を <strong>Autopilot</strong> に変更してください。すでにAutopilotになっている場合はそのまま進みます。Autopilotを選択できない場合は、組織の設定で制限されている可能性があるため、講師に確認してください。</p>
-<p class="image-container"><img src="../../img/e009cb85ca11a033.png"></p>
+<p>ここからは、長いタスクを自律的に進めるAutopilotモードを使います。Autopilotモードは、Copilotがファイルの作成・編集やコマンドの実行を、都度の確認なしで進めてくれます。</p>
+<p>チャット欄の動作モードを <strong>Autopilot</strong> に変更してください。Autopilotを選択できない場合は、組織の設定で制限されている可能性があるため、講師に確認してください。</p>
+<p class="image-container"><img src="../../img/eb1df7095dc5a217.png"></p>
+<p>また、Permission levelも <strong>Allow all</strong> に変更してください。これにより、Copilotがファイルの変更やコマンドの実行を確認なしで進められます。</p>
+<p class="image-container"><img src="../../img/90686efac5ec4223.png"></p>
 <p>有効化の確認や警告が表示された場合は、内容を確認してから進めてください。</p>
-<p class="image-container"><img src="../../img/db68abf4282f6932.png"></p>
+<p class="image-container"><img src="../../img/9d35f9330508c73e.png"></p>
 <p>設定が終わったら、次のように指示してみましょう。</p>
 <pre><code>plan.mdのステップ2以降の内容をすべて実装してください。
 各ステップでは実装と共にテストコードも作成し、動作を確認した上で次のステップに進んでください。
