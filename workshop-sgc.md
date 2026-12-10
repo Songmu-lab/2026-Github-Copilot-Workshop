@@ -431,8 +431,6 @@ Copilot Code Reviewの結果を閲覧しましょう。Copilotは以下のよう
 
 単純な修正であればコメント上に "Suggested changeset" として提案されるので、"Commit suggestion" をクリックして修正と取り込めます。複雑な変更の場合でも "Fix with Copilot" をクリックすれば、Cloud Agentのセッションが起動して自動的にコードの修正を行い、変更をPull Requestにコミットしてくれます。
 
-必要な修正を取り込んで、テストがすべてパスしたら、Pull Requestをマージしましょう。
-
 ## Pull requestのマージと動作確認
 
 必要な修正を取り込んで、テストがすべてパスしたら、Pull Requestをマージしましょう。
