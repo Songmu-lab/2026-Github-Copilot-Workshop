@@ -366,6 +366,7 @@ git push origin feature/pomodoro
 > **MCP の利点**: GitHub MCPサーバーを使用することで、Copilotがリポジトリの情報、Issues、Pull Requests、ブランチ情報などのGitHubメタデータに直接アクセスし、より詳細な分析や提案を行うことができます。
 
 ## Pull requestの作成とsummaryの生成
+Duration: 5
 
 Pushした後の内容について、GitHub.com上でPull Requestを作成しましょう。その際、CopilotにPull Requestの概要を生成してもらいましょう。
 
@@ -413,6 +414,7 @@ Copilotがコメントに 👀 で反応し、Cloud Agentのセッションが�
 Workflowの実行をApproveして、CIが通ることを確認しましょう。
 
 ## Copilot Code Reviewの結果確認と追加変更
+Duration: 5
 
 Copilot Code Reviewの結果を閲覧しましょう。Copilotは以下のようなコメントを残してくれます。
 
@@ -425,6 +427,7 @@ Copilot Code Reviewの結果を閲覧しましょう。Copilotは以下のよう
 単純な修正であればコメント上に "Suggested changeset" として提案されるので、"Commit suggestion" をクリックして修正を取り込めます。複雑な変更の場合でも "Fix with Copilot" をクリックすれば、Cloud Agentのセッションが起動して自動的にコードの修正を行い、変更をPull Requestにコミットしてくれます。
 
 ## Pull requestのマージと動作確認
+Duration: 5
 
 必要な修正を取り込んで、テストがすべてパスしたら、Pull Requestをマージしましょう。
 
@@ -440,9 +443,10 @@ git pull --ff-only origin main
 その後、テストサーバーを起動して、アプリケーションが正しく動作するか確認しましょう。
 
 ## Copilot Cloud Agentによる追加機能開発 (オプション)
-Duration: 20
 
 Cloud Agentを活用して、さらに機能追加を行ってみましょう。
+
+時間に余裕がある場合のオプションです。所要時間の目安は20分です。
 
 Cloud Agentの起動方法はいくつかありますが、ここでは、プロジェクトの改善提案をIssueとして自動生成し、Cloud Agentを活用してみましょう。
 
