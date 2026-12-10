@@ -348,38 +348,23 @@ git push origin feature/pomodoro
 
 #### 【オプション】MCP サーバーによる GitHub Issues の自動起票
 
-続いて、MCP サーバーを使用して実装計画をGitHub Issuesとして管理することもできます。
+実装計画のIssue化は実装前に行うと便利ですが、この演習では次の機能追加や改善の候補をIssueとして管理してみます。
 
 > aside negative
 >
-> **注意**: GitHub MCP サーバーが有効化されていない場合は、`.vscode/mcp.json` ファイル内から MCP サーバーを起動してください：
->
-> ```json
-> {
->   "servers": {
->     "github-mcp-server": {
->       "type": "http",
->       "url": "https://api.githubcopilot.com/mcp/"
->     }
->   }
-> }
-> ```
+> **注意**: GitHub MCP Serverはテンプレートの `.vscode/mcp.json` に設定済みです。Copilot Chatから利用できない場合は、このファイルを開き、`github-mcp-server` が未起動なら **Start** をクリックしてください。
 
 ```
-plan.mdの各ステップをGitHub issuesとして起票してください
+このポモドーロタイマーに追加できる機能や改善案を3つ提案し、それぞれGitHub Issueのタイトルと本文を作成してください。本文には実装内容と受け入れ条件を含めてください。Issueを作成する前に、3件の内容を提示して確認を待ってください。
 ```
 
-この指示により、Copilotは以下を実行します：
+内容を確認してからIssueを作成します：
 
-1. `plan.md` の内容を読み取り
-2. 各ステップを個別のIssueとして起票
-3. 各Issueには以下が含まれます：
-   - ステップのタイトルと詳細説明
-   - 実装すべき機能の要件
-   - 受け入れ条件
-   - 適切なラベルと優先度
+1. Copilotが提案した改善案とIssueの本文を確認する
+2. 必要に応じて内容を修正する
+3. 確認したIssueをGitHubに作成する
 
-これにより、計画的なプロジェクト管理とアジャイル開発が可能になります。
+作成したIssueは、後半のCloud Agentによる追加機能開発で使うこともできます。
 
 ![MCP Issues](github-copilot-workshop/img/mcp-issues.png)
 
