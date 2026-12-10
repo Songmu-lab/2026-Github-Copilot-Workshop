@@ -26,10 +26,10 @@
                   id="github-copilot-workshop"
                   title="SGC GitHub Copilot ワークショップ"
                   environment="web"
-                  feedback-link="https://example.com/feedback">
+                  feedback-link="">
     
       <google-codelab-step label="ワークショップについて" duration="5">
-        <p>GitHub Copilotワークショップへようこそ！このワークショップでは、GitHub Copilot を使ってコードの解説や改善を行う方法を学びます。 GitHub Copilot Chat は Chat 体験を通じて AI との対話を行うことができます。 ぜひ、このワークショップを通じて GitHub Copilot の使い方を学んでみましょう。</p>
+        <p>GitHub Copilotワークショップへようこそ！このワークショップでは、GitHub Copilotを使って、アプリケーションの設計・計画から実装・テスト、Pull Requestでのレビューまでを体験します。 GitHub Copilot Chat は Chat 体験を通じて AI との対話を行うことができます。 ぜひ、このワークショップを通じて GitHub Copilot の使い方を学んでみましょう。</p>
 <p class="image-container"><img alt="GitHub Copilot Logo" src="../../img/dcd9c52ce37f5b19.png"></p>
 <h2 is-upgraded>本日のゴール</h2>
 <ul>
@@ -56,10 +56,9 @@
 </ol>
 <p class="image-container"><img alt="Use this template ボタンをクリック" src="../../img/66e5879d9f31f170.png"></p>
 <ol type="1" start="3">
-<li>リポジトリ作成画面で、リポジトリ名を入力し <strong>Create repository</strong> ボタンをクリック</li>
+<li>リポジトリ作成画面で、<strong>Owner</strong> に講師から案内された Organization を選び、<strong>Repository name</strong> に <code>workshop-{あなたのユーザー名}</code> と入力して <strong>Create repository</strong> ボタンをクリック（例: <code>workshop-johndoe</code>）</li>
 </ol>
 <p class="image-container"><img alt="Create repository ボタンをクリック" src="../../img/c9edec8cdbdd7a7a.png"></p>
-<p>本日利用するオーガニゼーション配下にリポジトリを作成してください。リポジトリ名は <code>workshop-{あなたのユーザー名}</code> などとしてください（例: <code>workshop-johndoe</code>）。</p>
 <p>テンプレートからの作成が完了すると、新しいリポジトリが作成されます。</p>
 <h2 is-upgraded>ステップ2: 開発環境のセットアップ</h2>
 <p>作成したリポジトリを使って、GitHub Codespacesで開発環境を準備します：</p>
@@ -76,7 +75,7 @@
       </google-codelab-step>
     
       <google-codelab-step label="ポモドーロタイマーを作ってみよう" duration="5">
-        <p>ここまでで、VS Code上で利用できるGitHub Copilotの基本的な使い方を学びました。次は、実際にアプリケーションを開発してみましょう。</p>
+        <p>Codespacesで開発環境を準備できたら、ここからAgentモードを使って実際にアプリケーションを開発してみましょう。</p>
 <p>今回のハンズオンでは、ポモドーロタイマーアプリケーションを開発します。このアプリケーションは、作業時間と休憩時間を設定し、タイマーを管理する機能を持っています。</p>
 <p>以下のようなUIを持つアプリケーションを作成することを目指します。</p>
 <p class="image-container"><img alt="ポモドーロタイマーUI" src="../../img/8e24c2d7e6a91e1b.png"></p>
@@ -101,6 +100,7 @@
       <google-codelab-step label="ポモドーロタイマーの設計を考える" duration="10">
         <p>まず、いきなり実装を始めるのではなく、どういった方針・設計で進めるかをCopilotに相談してみましょう。ここから先は、Agentモードで進めていきます。Copilot Chatには&#34;Agent&#34;, &#34;Ask&#34;, &#34;Plan&#34; という3つのモードがありますが、デフォルトではAgentモードになっています。</p>
 <p class="image-container"><img alt="エージェントモード選択" src="../../img/f8768458a08951e1.png"></p>
+<p>Agentモードとは別に、ファイル変更やコマンド実行の確認方法を決める権限レベルがあります。初期値はVS Codeのバージョンや組織の設定によって異なり、Autopilotになっている場合もあります。前半は実行前に確認しながら進めるため、チャット入力欄の権限設定（Permission Level）で <strong>Default Approvals</strong> を選択してください。</p>
 <p>また、LLMの選択については今回は自動的に適したモデルを選択するAutoモードで進めていきます。Autoモードでは、タスクの内容や複雑さに応じて、最適なモデルが自動的に選択されます。</p>
 <p class="image-container"><img src="../../img/d5715629f0c55906.png"></p>
 <aside class="special"><p><strong>Planモード</strong>: 今回のように方針や設計を相談する際にはPlanモードも有効です。Planモードはファイルの変更を一切行わず、ユーザーがCopilotと相談しながら、実装プランを作成します。複雑なタスクを分解し、Agentが順序立てて実装するための計画を立案してくれます。今回は方針をファイルに都度記録しながら進めるため、Agentモードで進めていきますが、Planモードもぜひ試してみてください。</p>
@@ -144,9 +144,7 @@
 <pre><code>このポモドーロタイマーアプリケーションを段階的に実装していきたいと考えています。  
 添付の画像とアーキテクチャ、機能一覧を踏まえて、どのような粒度で機能を実装していくべきか、段階的な実装計画を提案してください。
 </code></pre>
-<p>私が試したところ、6つのステップからなる計画を提案してくれました。この点についても、もっとこうしてほしいなどがあれば、Copilotに指摘してみましょう。そして、この内容も後で参照できるように、<code>plan.md</code> というファイルにまとめて保存しておきましょう。その際、どういうプロンプトで指示するべきかは、みなさん自身で考えてみてください。</p>
-<pre><code>plan.md
-</code></pre>
+<p>私が試したところ、6つのステップからなる計画を提案してくれました。この点についても、もっとこうしてほしいなどがあれば、Copilotに指摘してみましょう。そして、この内容を後で参照できるように <code>plan.md</code> として保存してください。保存を依頼するプロンプトは、ここでは例を示さず、みなさん自身で考えてみましょう。</p>
 
 
       </google-codelab-step>
@@ -157,13 +155,11 @@
 <p>実装を始める前に、作業用のブランチを作成しましょう。 <code>git switch -c feature/pomodoro</code> としても良いのですが、ここではCopilotに作ってもらいましょう。</p>
 <pre><code>実装を進めたいので、作業用のブランチを作成してください。ブランチ名は feature/pomodoro としてください。
 </code></pre>
-<p>すると、Copilotはgitコマンドを使って良いかどうかを尋ねてきます。このように、エージェントが何かのコマンドを実行する前にはユーザーに確認を求めてきます。コマンド実行を許可するため &#34;Allow&#34; をクリックします。</p>
+<p>Default Approvalsでは、Copilotがコマンドの実行前に許可を求めることがあります。確認が表示されたら内容を確認し、問題がなければ &#34;Allow&#34; をクリックします。</p>
 <p class="image-container"><img src="../../img/b83218cbefc98d97.png"></p>
 <h2 is-upgraded>2. プロジェクト構成の準備</h2>
-<p>まずは、今回のアーキテクチャに従ったプロジェクトのディレクトリ構成を作成しましょう。</p>
-<p>まずは、<code>architecture.md</code> のようなアーキテクチャを実現するにあたって、現在のプロジェクトのフォルダ構成を修正してください。必要に応じてファイルの移動や、設定ファイルの変更も行ってください。</p>
-<p>その後、<code>pomodoro.png</code>, <code>architecture.md</code>, <code>plan.md</code> を添付した上で、次のようにCopilotに指示を出してみましょう。</p>
-<pre><code>plan.mdのステップ１を実装してください。その際、すでにこのプロジェクトにあるファイルを別のディレクトリに移動する必要があれば、その作業も実行してください。もし追加で考慮が必要なことがあれば、私に質問してください。
+<p>作成した設計と実装計画をもとに、ステップ1に進みます。<code>pomodoro.png</code>、<code>architecture.md</code>、<code>plan.md</code> を添付して、次のようにCopilotに指示してみましょう。</p>
+<pre><code>plan.mdのステップ1を実装してください。その際、すでにこのプロジェクトにあるファイルを別のディレクトリに移動する必要があれば、その作業も実行してください。もし追加で考慮が必要なことがあれば、私に質問してください。
 </code></pre>
 <p>すると、私のケースでは以下のように検討が必要な質問をしてきました。こういった場合には、必要な情報を提供しましょう。</p>
 <p class="image-container"><img alt="Copilotからの質問例" src="../../img/8254991301cd47cd.png"></p>
@@ -177,7 +173,7 @@
 <p>動作確認環境はCopilotが自動的に開いてくれることもありますが、わからない場合は次のように聞いてみましょう。</p>
 <pre><code>ブラウザで動作確認したいです。
 </code></pre>
-<p>Copilotがlocalhostでアプリケーションを起動してくれます。Codespaces環境ではPort Forwarding機能を使って自動的に動作確認のための一時的なURLを生成してくれます。エディタ下部のアンテナアイコンからFowardingの状況を確認できます。</p>
+<p>Copilotがlocalhostでアプリケーションを起動してくれます。Codespaces環境ではPort Forwarding機能を使って自動的に動作確認のための一時的なURLを生成してくれます。エディタ下部のアンテナアイコンからForwardingの状況を確認できます。</p>
 <p class="image-container"><img src="../../img/6da23b52a2ef9035.png"></p>
 <p>以下が、私の場合のステップ1の実装結果です。この段階でどのようなアプリケーションになっているかは人によって異なるでしょう。</p>
 <p class="image-container"><img src="../../img/6fc8728411c435bc.png"></p>
@@ -194,59 +190,26 @@
 バックエンドとフロントエンド両方作成してください。  
 テストに失敗した場合は、そのエラーを解決するために必要な修正も行ってください。
 </code></pre>
-<p>すると、Copilotがユニットテストのコードを記述して実行・修正までおこなってくれます。Copilotが<code>go test</code>など何かのコマンドを実行する前には、ユーザーに確認を求めてきます。もし、そのコマンドを実行してエラーが発生した場合、エージェントはエラー解決のための修正を自律的に実施します。</p>
+<p>すると、Copilotがユニットテストのコードを記述して実行・修正までおこなってくれます。Default Approvalsでは、<code>go test</code>などのコマンドを実行する前に確認が表示されることがあります。テストでエラーが発生した場合、エージェントは原因を調べて修正を提案・実施します。</p>
 
 
       </google-codelab-step>
     
       <google-codelab-step label="残りの機能をAutopilotで実装しよう" duration="10">
         <p>残りの機能も同様にステップごとに進めて行けば良いわけですが、残りを一気に実装してみましょう。</p>
-<p>ここでは、ロングタスクを自律的に完遂してくれるAutopilotという機能を使います。VS CodeでAutopilotはpermission levelの選択肢として用意されています。Autopilotでは、Copilot がファイルの作成・編集やコマンドの実行を確認なしで自律的に進めるため、大規模な実装を一気におこなってほしい場面に適しています。</p>
-<p>Copilot ChatのPermission LevelをAutopilotに変更しましょう。デフォルトでは&#34;Default Approvals&#34; となっているところを &#34;Autopilot&#34; に変更します。</p>
+<p>ここでは、長いタスクを自律的に進めるAutopilotを使います。Autopilotでは、Copilotがファイルの作成・編集やコマンドの実行を、都度の確認なしで進めることがあります。</p>
+<p>チャット入力欄の権限設定（Permission Level）を <strong>Autopilot</strong> に変更してください。すでにAutopilotになっている場合はそのまま進みます。Autopilotを選択できない場合は、組織の設定で制限されている可能性があるため、講師に確認してください。</p>
 <p class="image-container"><img src="../../img/e009cb85ca11a033.png"></p>
-<p>Autopilotを選択すると、以下のような警告が表示されます。Codespaces上で有効にする分にはリスクも少ないので、&#34;Enable&#34; を選択しましょう。</p>
+<p>有効化の確認や警告が表示された場合は、内容を確認してから進めてください。</p>
 <p class="image-container"><img src="../../img/db68abf4282f6932.png"></p>
 <p>設定が終わったら、次のように指示してみましょう。</p>
-<pre><code>plan.mdのフェーズ2以降の内容をすべて実装してください。  
+<pre><code>plan.mdのステップ2以降の内容をすべて実装してください。
 各ステップでは実装と共にテストコードも作成し、動作を確認した上で次のステップに進んでください。
 </code></pre>
 <p>うまく設定できてれば、Copilotが自律的に実装を進めてくれます。この実装は10分程度かそれ以上かかると予想されるので、休憩してコーヒーでも飲んで待ちましょう。</p>
 <p class="image-container"><img src="../../img/c5d232ba19864044.png"></p>
-<aside class="warning"><p> Autopilotは強力な機能ですが、その分、Copilotがファイルの変更やコマンドの実行をユーザーの確認なしで自律的に行うため、リスクも伴います。プロンプトの与え方が悪いと、思わぬファイルの上書きやコマンドの実行が行われる可能性があるため、特にローカル環境での利用時には注意が必要です。 また、与えた計画の内容が不十分だと期待する実装が得られません。それどころか、堂々巡りになってしまっていつまでも実装が完了せず、無駄にAIクレジットを消費してしまう可能性もあります。 Autopilotを使用する際には、プロンプトの内容や計画の内容を十分に吟味してから指示を出すことが重要です。</p>
+<aside class="warning"><p> Autopilotは強力な機能ですが、ファイルの変更やコマンドの実行を都度確認せずに進めることがあり、意図しない変更やコマンド実行のリスクがあります。Codespaces上でも、共有リポジトリへの変更などの影響を考慮し、指示する範囲を明確にして、完了後は差分や実行結果を確認してください。 また、与えた計画の内容が不十分だと期待する実装が得られません。それどころか、堂々巡りになってしまっていつまでも実装が完了せず、無駄にAIクレジットを消費してしまう可能性もあります。 Autopilotを使用する際には、プロンプトの内容や計画の内容を十分に吟味してから指示を出すことが重要です。</p>
 </aside>
-
-
-      </google-codelab-step>
-    
-      <google-codelab-step label="次のタスクに向けた設定確認" duration="5">
-        <p>ここから先のステップでは、GitHub.com上でのCopilot機能やCloud Agentを使用します。そのために必要な設定がされているか念のため確認しましょう。</p>
-<h2 is-upgraded>1. Copilot 機能の有効化</h2>
-<p>GitHubで利用可能なCopilot機能を有効化しましょう。</p>
-<ol type="1">
-<li>GitHubの右上のプロフィールアイコンをクリック</li>
-<li><strong>Copilot settings</strong> を選択</li>
-</ol>
-<p class="image-container"><img alt="Copilot 設定" src="../../img/e0788a8fe3eff510.png"></p>
-<p>以下の機能を有効化してください：</p>
-<ul>
-<li><strong>Editor preview features</strong> - エディタのプレビュー機能</li>
-<li><strong>Copilot code review</strong> - コードレビュー機能</li>
-<li><strong>Copilot Cloud Agent</strong> - 自律的なコーディングエージェント</li>
-</ul>
-<h2 is-upgraded>2. リポジトリの Issues と Actions を有効化</h2>
-<p><strong>⚠️ この手順は、Issues や Actions が無効になっているユーザーのみ対象です。</strong> すでに有効になっている場合はスキップしてください。</p>
-<p>テンプレートから作成したリポジトリでは、デフォルトで Issues と Actions が無効になっている場合があります。後のステップで使用するため、無効になっている方は有効化しておきましょう。</p>
-<h3 is-upgraded>Issues の有効化</h3>
-<ol type="1">
-<li>自分のリポジトリの <strong>Settings</strong> タブをクリック</li>
-<li><strong>General</strong> セクションの <strong>Features</strong> を確認</li>
-<li><strong>Issues</strong> にチェックを入れる</li>
-</ol>
-<h3 is-upgraded>Actions の有効化</h3>
-<ol type="1">
-<li>リポジトリの <strong>Actions</strong> タブをクリック</li>
-<li>「I understand my workflows, go ahead and enable them」をクリックして有効化</li>
-</ol>
 
 
       </google-codelab-step>
@@ -257,8 +220,8 @@
 <p>UI上の特定の要素に対して指示を出したい場合は、UIのスクリーンショットをCopilotにアップロードすることで、その要素を認識させることができます。その際、スクリーンショットの上に特に指摘したい箇所を丸で囲むなり、矢印を引くなりして、どの要素に対して指示を出したいのかを明確にすると良いでしょう。</p>
 <p>または、現状のスクリーンショットと、期待するスクリーンショットを2枚アップロードすることで、その差分を確認してもらい、期待するUIにできるだけ近づくように指示を出すこともできます。</p>
 <h2 is-upgraded>毎回同じような指示を出している場合</h2>
-<p>プロンプトを書いたり、文脈を指定する際に、頻繁に同じような指示を出している場合は、Copilotにその指示を覚えさせることができます。具体的には、プロジェクト内に <code>AGENTS.md</code> や <code>.github/copilot-instructions.md</code> というファイルを作成し、その中に指示を書いておきます。このファイルがあると、Copilotはその指示を自動的に読み込み、以降のチャットでその指示を参照することができます。</p>
-<p>以下にカスタム指示のサンプルを示します。</p>
+<p>プロンプトで頻繁に同じ指示を出している場合は、<code>AGENTS.md</code> に記載してCopilotに参照させることができます。このテンプレートには <code>AGENTS.md</code> がすでにあり、ポモドーロタイマー関連のファイルは <code>pomodoro/</code> 配下に置くことや、ドキュメントは日本語で書くことが定められています。まず内容を確認し、既存の指示は残したまま、必要な指示を追記してください。</p>
+<p>例えば、<code>AGENTS.md</code> に次のようなプロジェクト固有の指示を追加できます。</p>
 <pre><code language="language-markdown" class="language-markdown">このプロジェクトは、ポモドーロタイマーをGoのnet/httpで実装するものです。
 
 以下はプロジェクトの重要なファイルです。ユーザーの指示に対して、必要に応じてこれらのファイルを参照してください。
@@ -268,6 +231,7 @@
  - `plan.md`: 段階的な実装計画です。
 </code></pre>
 <p>そのほかにも、プロジェクトをビルドするコマンドやテストを実行するコマンドなど、プロジェクトに特有のコマンドを記載しておくと、Copilotはそのコマンドを自動的に使用するようになります。</p>
+<p>複数の作業で再利用する専門的な手順は、Agent Skillsとして分けてまとめることもできます。例えば <code>.agents/skills/<skill-name>/SKILL.md</code> に手順と利用する場面を書き、必要に応じてスクリプトなどを同じフォルダに置きます。<code>AGENTS.md</code> がプロジェクト全体の共通指示を記載するのに対し、Agent Skillsは対応する環境で、依頼内容に応じて読み込まれる手順です。詳しくは<a href="https://docs.github.com/en/copilot/concepts/customizations/agent-skills" target="_blank">GitHub CopilotのAgent Skillsドキュメント</a>を参照してください。</p>
 <h2 is-upgraded>なかなか実装が進まなかったり、バグを解決できない場合</h2>
 <p>このような場合には、以下のアプローチを試してみましょう。</p>
 <ul>
@@ -289,37 +253,22 @@ git push origin feature/pomodoro
 <h2 is-upgraded>方法B: Copilotによるコミットの作成</h2>
 <p>エージェントモードでCopilotに直接指示してコミットとPushを行います。以下のプロンプトを実行してください：</p>
 <pre><code>機能の作成が完了したので、コードの差分をgitのステージングにあげてください。  
-その後、適切なコミットメッセージでコミットいただき、リモートブランチに変更をPushしてください。
+その後、適切なコミットメッセージでコミットし、リモートブランチに変更をPushしてください。
 </code></pre>
-<p class="image-container"><img alt="MCP による Git ワークフロー" src="../../img/26ebf645a750b3a6.png"></p>
+<p class="image-container"><img alt="CopilotによるGitワークフロー" src="../../img/26ebf645a750b3a6.png"></p>
 <h3 is-upgraded>【オプション】MCP サーバーによる GitHub Issues の自動起票</h3>
-<p>続いて、MCP サーバーを使用して実装計画をGitHub Issuesとして管理することもできます。</p>
-<aside class="warning"><p><strong>注意</strong>: GitHub MCP サーバーが有効化されていない場合は、<code>.vscode/mcp.json</code> ファイル内から MCP サーバーを起動してください：</p>
-<pre><code language="language-json" class="language-json">{
-  &#34;servers&#34;: {
-    &#34;github-mcp-server&#34;: {
-      &#34;type&#34;: &#34;http&#34;,
-      &#34;url&#34;: &#34;https://api.githubcopilot.com/mcp/&#34;
-    }
-  }
-}
-</code></pre>
+<p>実装計画のIssue化は実装前に行うと便利ですが、この演習では次の機能追加や改善の候補をIssueとして管理してみます。</p>
+<aside class="warning"><p><strong>注意</strong>: GitHub MCP Serverはテンプレートの <code>.vscode/mcp.json</code> に設定済みです。Copilot Chatから利用できない場合は、このファイルを開き、<code>github-mcp-server</code> が未起動なら <strong>Start</strong> をクリックしてください。</p>
 </aside>
-<pre><code>plan.mdの各ステップをGitHub issuesとして起票してください
+<pre><code>このポモドーロタイマーに追加できる機能や改善案を3つ提案し、それぞれGitHub Issueのタイトルと本文を作成してください。本文には実装内容と受け入れ条件を含めてください。Issueを作成する前に、3件の内容を提示して確認を待ってください。
 </code></pre>
-<p>この指示により、Copilotは以下を実行します：</p>
+<p>内容を確認してからIssueを作成します：</p>
 <ol type="1">
-<li><code>plan.md</code> の内容を読み取り</li>
-<li>各ステップを個別のIssueとして起票</li>
-<li>各Issueには以下が含まれます： <ul>
-<li>ステップのタイトルと詳細説明</li>
-<li>実装すべき機能の要件</li>
-<li>受け入れ条件</li>
-<li>適切なラベルと優先度</li>
-</ul>
-</li>
+<li>Copilotが提案した改善案とIssueの本文を確認する</li>
+<li>必要に応じて内容を修正する</li>
+<li>確認したIssueをGitHubに作成する</li>
 </ol>
-<p>これにより、計画的なプロジェクト管理とアジャイル開発が可能になります。</p>
+<p>作成したIssueは、後半のCloud Agentによる追加機能開発で使うこともできます。</p>
 <p class="image-container"><img alt="MCP Issues" src="../../img/b03e6ea597ff6ae3.png"></p>
 <aside class="special"><p><strong>MCP の利点</strong>: GitHub MCPサーバーを使用することで、Copilotがリポジトリの情報、Issues、Pull Requests、ブランチ情報などのGitHubメタデータに直接アクセスし、より詳細な分析や提案を行うことができます。</p>
 </aside>
@@ -327,7 +276,7 @@ git push origin feature/pomodoro
 
       </google-codelab-step>
     
-      <google-codelab-step label="Pull requestの作成とsummaryの生成" duration="0">
+      <google-codelab-step label="Pull requestの作成とsummaryの生成" duration="5">
         <p>Pushした後の内容について、GitHub.com上でPull Requestを作成しましょう。その際、CopilotにPull Requestの概要を生成してもらいましょう。</p>
 <ol type="1">
 <li>GitHub上で自分のリポジトリにアクセス</li>
@@ -344,7 +293,7 @@ git push origin feature/pomodoro
         <p>Pull Request上で、Copilotのコードレビュー機能を活用してみましょう。</p>
 <h2 is-upgraded>Copilotをレビュワーとしてアサイン</h2>
 <p><strong>Reviewers</strong> セクションで <strong>Copilot</strong> をアサインすることで、Copilotをレビュワーとしてアサインし、コードのレビューを依頼できます。</p>
-<aside class="special"><p><strong>自動アサインの設定</strong>: Settings » Branches » Rulesets » Require a pull request before merging » Automatically request Copilot code reviewにチェックを入れることで、Pull Requestを開いた時、自動的にCopilotがアサインされるようになります。</p>
+<aside class="special"><p><strong>レビューの自動依頼（オプション）</strong>: リポジトリのルールセットを管理できる場合は、<strong>Settings → Rules → Rulesets</strong> で対象ブランチのルールセットを作成または編集し、独立したルール <strong>Automatically request Copilot code review</strong> を有効にできます。ルールセットが有効になると、対象ブランチへのPull Requestを開いたときにCopilotのレビューが自動で依頼されます。この演習では、上記の手動依頼で進めてください。</p>
 </aside>
 <p class="image-container"><img alt="Copilot自動アサインの設定" src="../../img/bc9c16ab7a83d165.png"></p>
 
@@ -365,7 +314,7 @@ git push origin feature/pomodoro
 
       </google-codelab-step>
     
-      <google-codelab-step label="Copilot Code Reviewの結果確認と追加変更" duration="0">
+      <google-codelab-step label="Copilot Code Reviewの結果確認と追加変更" duration="5">
         <p>Copilot Code Reviewの結果を閲覧しましょう。Copilotは以下のようなコメントを残してくれます。</p>
 <ul>
 <li><strong>Pull Requestのオーバービュー</strong>: コードの変更内容の要約</li>
@@ -373,22 +322,26 @@ git push origin feature/pomodoro
 <li><strong>改善提案</strong>: コードの品質向上のための具体的な提案</li>
 </ul>
 <p class="image-container"><img src="../../img/7ecc30fc8e5801ae.png"></p>
-<p>単純な修正であればコメント上に &#34;Suggested changeset&#34; として提案されるので、&#34;Commit suggestion&#34; をクリックして修正と取り込めます。複雑な変更の場合でも &#34;Fix with Copilot&#34; をクリックすれば、Cloud Agentのセッションが起動して自動的にコードの修正を行い、変更をPull Requestにコミットしてくれます。</p>
-<p>必要な修正を取り込んで、テストがすべてパスしたら、Pull Requestをマージしましょう。</p>
+<p>単純な修正であればコメント上に &#34;Suggested changeset&#34; として提案されるので、&#34;Commit suggestion&#34; をクリックして修正を取り込めます。複雑な変更の場合でも &#34;Fix with Copilot&#34; をクリックすれば、Cloud Agentのセッションが起動して自動的にコードの修正を行い、変更をPull Requestにコミットしてくれます。</p>
 
 
       </google-codelab-step>
     
-      <google-codelab-step label="Pull requestのマージと動作確認" duration="0">
+      <google-codelab-step label="Pull requestのマージと動作確認" duration="5">
         <p>必要な修正を取り込んで、テストがすべてパスしたら、Pull Requestをマージしましょう。</p>
 <p class="image-container"><img src="../../img/8dd804c3beff5e2d.png"></p>
-<p>改めて、テストサーバーを起動して、ちゃんと動くか確認してみましょう。</p>
+<p>PRをマージしたらCodespacesに戻り、<code>main</code> ブランチを最新の状態にしてから動作確認します。ターミナルで次を実行してください。</p>
+<pre><code language="language-shell" class="language-shell">git switch main
+git pull --ff-only origin main
+</code></pre>
+<p>その後、テストサーバーを起動して、アプリケーションが正しく動作するか確認しましょう。</p>
 
 
       </google-codelab-step>
     
-      <google-codelab-step label="Copilot Cloud Agentによる追加機能開発 (オプション)" duration="20">
+      <google-codelab-step label="Copilot Cloud Agentによる追加機能開発 (オプション)" duration="0">
         <p>Cloud Agentを活用して、さらに機能追加を行ってみましょう。</p>
+<p>時間に余裕がある場合のオプションです。所要時間の目安は20分です。</p>
 <p>Cloud Agentの起動方法はいくつかありますが、ここでは、プロジェクトの改善提案をIssueとして自動生成し、Cloud Agentを活用してみましょう。</p>
 <p>(IssueやPull Requestを事前に作らずとも、ブラウザ上のチャットから実装を進めてもらうことも出来ます。)</p>
 <h2 is-upgraded>GitHub Copilotでのissue自動起票</h2>
@@ -404,7 +357,6 @@ git push origin feature/pomodoro
 円形プログレスバーのアニメーション: 残り時間に応じて滑らかに減少するアニメーション
 色の変化: 時間経過に応じて青→黄→赤にグラデーション変化
 背景エフェクト: 集中時間中は背景にパーティクルエフェクトや波紋アニメーション
-テスト目的: 視覚的な没入感がユーザーの集中力に与える影響を測定
 
 パターンB: カスタマイズ性の向上
 
@@ -412,7 +364,6 @@ git push origin feature/pomodoro
 テーマ切り替え: ダーク/ライト/フォーカスモード（ミニマル）
 サウンド設定: 開始音/終了音/tick音のオン/オフ切り替え
 休憩時間カスタム: 5/10/15分から選択
-テスト目的: 個人の好みに合わせた設定がユーザー継続率に与える影響を測定
 
 パターンC: ゲーミフィケーション要素の追加
 
@@ -420,21 +371,21 @@ git push origin feature/pomodoro
 達成バッジ: 「3日連続」「今週10回完了」などの実績システム
 週間/月間統計: より詳細なグラフ表示（完了率、平均集中時間など）
 ストリーク表示: 連続日数のカウント表示
-テスト目的: ゲーミフィケーション要素がモチベーション維持と継続利用に与える影響を測定
 </code></pre>
 <p class="image-container"><img alt="GitHub Copilotでのissue作成" src="../../img/a69389a1032d0aab.png"></p>
 <h2 is-upgraded>Issueの作成とCloud Agentのアサイン</h2>
 <ol type="1">
-<li><strong>Copilotが3つのIssueを自動生成</strong>します</li>
+<li><strong>Copilotが3つのIssue案を作成</strong>します</li>
 <li>各Issueの内容を確認し、必要に応じて編集</li>
 <li><strong>Create</strong> ボタンをクリックして各Issueを作成</li>
-<li>Issue画面に遷移後、<strong>Assignees</strong> セクションで <strong>Copilot</strong> を選択してCloud Agentをアサイン</li>
+<li>Issue画面に遷移後、まず取り組むIssueを1つ選び、<strong>Assignees</strong> セクションで <strong>Copilot</strong> を選択してCloud Agentをアサイン</li>
 </ol>
+<p>複数のIssueを同時に進めると、同じファイルへの変更が競合することがあります。まずは1つのIssueのPRを確認してから、次のIssueに取り組みましょう。</p>
 <p class="image-container"><img alt="Cloud AgentをIssueにアサイン" src="../../img/14fa8fd6031e20b8.png"></p>
 <h2 is-upgraded>期待されるPull Requestの結果</h2>
-<p>Cloud Agentがアサインされると、以下のような結果が期待できます：</p>
+<p>Cloud Agentが選んだIssueにアサインされると、以下のような結果が期待できます：</p>
 <ul>
-<li><strong>自動的なコード実装</strong>: 各Issueの要件に基づいた機能実装</li>
+<li><strong>自動的なコード実装</strong>: Issueの要件に基づいた機能実装</li>
 <li><strong>Pull Requestの作成</strong>: 実装完了後の自動PR作成</li>
 <li><strong>包括的なテスト</strong>: 単体テストとUIテストの両方を含む</li>
 </ul>
@@ -455,9 +406,9 @@ git push origin feature/pomodoro
 <p>このワークショップでは以下のことを学びました：</p>
 <ol type="1">
 <li><strong>GitHub Copilot の基本的な使い方</strong></li>
-<li><strong>エージェントモードでのコードの解説・改善</strong></li>
+<li><strong>Agentモードで設計・計画を立て、段階的に実装する方法</strong></li>
 <li><strong>AI をコントロールしながら実装するスペック駆動開発</strong></li>
-<li><strong>強力なモデルとツールを用いた AI 駆動開発</strong></li>
+<li><strong>Copilot Code ReviewとCloud Agentを活用したPull Requestのワークフロー</strong></li>
 </ol>
 <h2 is-upgraded>次のステップ</h2>
 <ul>
