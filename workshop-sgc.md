@@ -412,7 +412,7 @@ Pull Request上で、Copilotのコードレビュー機能を活用してみま�
 
 > aside positive
 >
-> **自動アサインの設定**: Settings >> Branches >> Rulesets >> Require a pull request before merging >> Automatically request Copilot code reviewにチェックを入れることで、Pull Requestを開いた時、自動的にCopilotがアサインされるようになります。
+> **レビューの自動依頼（オプション）**: リポジトリのルールセットを管理できる場合は、**Settings → Rules → Rulesets** で対象ブランチのルールセットを作成または編集し、独立したルール **Automatically request Copilot code review** を有効にできます。ルールセットが有効になると、対象ブランチへのPull Requestを開いたときにCopilotのレビューが自動で依頼されます。この演習では、上記の手動依頼で進めてください。
 
 ![Copilot自動アサインの設定](github-copilot-workshop/img/copilot-auto-assign-settings.png)
 
