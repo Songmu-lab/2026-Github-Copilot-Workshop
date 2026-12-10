@@ -363,7 +363,8 @@ git push origin feature/pomodoro
 その後、適切なコミットメッセージでコミットし、リモートブランチに変更をPushしてください。
 ```
 
-![CopilotによるGitワークフロー](github-copilot-workshop/img/mcp-git-workflow.png)
+
+![](https://i.gyazo.com/c06821950daec456db42617d0cb071db.png)
 
 #### 【オプション】MCP サーバーによる GitHub Issues の自動起票
 
@@ -400,7 +401,7 @@ Pushした後の内容について、GitHub.com上でPull Requestを作成しま
 2. **Open a pull request** をクリック
 3. Pull Request作成画面で、**Copilotのアイコン** >> **Summary** をクリック
 
-![Pull RequestでのCopilot Summary](github-copilot-workshop/img/pull-request-copilot-summary.png)
+![](https://i.gyazo.com/427b857c2792c058b2fbdca24cd2ad28.png)
 
 Copilotが自動的にPull Requestの概要を生成してくれます。
 
@@ -411,13 +412,13 @@ Pull Request上で、Copilotのコードレビュー機能を活用してみま�
 
 ### Copilotをレビュワーとしてアサイン
 
-**Reviewers** セクションで **Copilot** をアサインすることで、Copilotをレビュワーとしてアサインし、コードのレビューを依頼できます。
+**Reviewers** セクションで **Copilot** にレビューを依頼すると、Copilot code review (CCR) が開始されます。Pull Requestのコード変更内容を分析し、潜在的な問題点や改善点を指摘してくれます。CCRはいくつかの思考レベルを設定できますが、ここでは "Lite" を選択してみましょう。
 
 > aside positive
 >
 > **レビューの自動依頼（オプション）**: リポジトリのルールセットを管理できる場合は、**Settings → Rules → Rulesets** で対象ブランチのルールセットを作成または編集し、独立したルール **Automatically request Copilot code review** を有効にできます。ルールセットが有効になると、対象ブランチへのPull Requestを開いたときにCopilotのレビューが自動で依頼されます。この演習では、上記の手動依頼で進めてください。
 
-![Copilot自動アサインの設定](github-copilot-workshop/img/copilot-auto-assign-settings.png)
+![](https://i.gyazo.com/a0c7747b7fcb2e249b43fc02a457e7a2.png)
 
 ## Copilot Cloud AgentにPull Requestの修正を依頼
 Duration: 5
@@ -431,7 +432,9 @@ Copilot Code Reviewは少し時間がかかるので、待っている間にCopi
 バックエンド・フロントエンド両方テストしてください。 @copilot
 ```
 
-![](https://gyazo.com/5bcb72dae70025e8f5b834ef4963d00a.png)
+![](https://i.gyazo.com/88e4b00e47c7e759a124074108bd9956.png)
+
+![](https://i.gyazo.com/039a94e50f80e35629c41c339bc17973.png)
 
 Copilotがコメントに 👀 で反応し、Cloud Agentのセッションが起動してコードの修正を行い、Pull Requestにコミットしてくれます。
 

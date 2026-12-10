@@ -270,7 +270,7 @@ git push origin feature/pomodoro
 <pre><code>機能の作成が完了したので、コードの差分をgitのステージングにあげてください。  
 その後、適切なコミットメッセージでコミットし、リモートブランチに変更をPushしてください。
 </code></pre>
-<p class="image-container"><img alt="CopilotによるGitワークフロー" src="../../img/26ebf645a750b3a6.png"></p>
+<p class="image-container"><img src="../../img/18169f4c189b6aeb.png"></p>
 <h3 is-upgraded>【オプション】MCP サーバーによる GitHub Issues の自動起票</h3>
 <p>実装計画のIssue化は実装前に行うと便利ですが、この演習では次の機能追加や改善の候補をIssueとして管理してみます。</p>
 <aside class="warning"><p><strong>注意</strong>: GitHub MCP Serverはテンプレートの <code>.vscode/mcp.json</code> に設定済みです。Copilot Chatから利用できない場合は、このファイルを開き、<code>github-mcp-server</code> が未起動なら <strong>Start</strong> をクリックしてください。</p>
@@ -298,7 +298,7 @@ git push origin feature/pomodoro
 <li><strong>Open a pull request</strong> をクリック</li>
 <li>Pull Request作成画面で、<strong>Copilotのアイコン</strong> » <strong>Summary</strong> をクリック</li>
 </ol>
-<p class="image-container"><img alt="Pull RequestでのCopilot Summary" src="../../img/f379c36d2daae6be.png"></p>
+<p class="image-container"><img src="../../img/1830fad60fc0d6bb.png"></p>
 <p>Copilotが自動的にPull Requestの概要を生成してくれます。</p>
 
 
@@ -307,10 +307,10 @@ git push origin feature/pomodoro
       <google-codelab-step label="Copilot Code Review" duration="5">
         <p>Pull Request上で、Copilotのコードレビュー機能を活用してみましょう。</p>
 <h2 is-upgraded>Copilotをレビュワーとしてアサイン</h2>
-<p><strong>Reviewers</strong> セクションで <strong>Copilot</strong> をアサインすることで、Copilotをレビュワーとしてアサインし、コードのレビューを依頼できます。</p>
+<p><strong>Reviewers</strong> セクションで <strong>Copilot</strong> にレビューを依頼すると、Copilot code review (CCR) が開始されます。Pull Requestのコード変更内容を分析し、潜在的な問題点や改善点を指摘してくれます。CCRはいくつかの思考レベルを設定できますが、ここでは &#34;Lite&#34; を選択してみましょう。</p>
 <aside class="special"><p><strong>レビューの自動依頼（オプション）</strong>: リポジトリのルールセットを管理できる場合は、<strong>Settings → Rules → Rulesets</strong> で対象ブランチのルールセットを作成または編集し、独立したルール <strong>Automatically request Copilot code review</strong> を有効にできます。ルールセットが有効になると、対象ブランチへのPull Requestを開いたときにCopilotのレビューが自動で依頼されます。この演習では、上記の手動依頼で進めてください。</p>
 </aside>
-<p class="image-container"><img alt="Copilot自動アサインの設定" src="../../img/bc9c16ab7a83d165.png"></p>
+<p class="image-container"><img src="../../img/77adcb5812b5c3cb.png"></p>
 
 
       </google-codelab-step>
@@ -321,7 +321,8 @@ git push origin feature/pomodoro
 <pre><code>自動テスト用のGitHub Actions用のワークフローを加えてください。
 バックエンド・フロントエンド両方テストしてください。 @copilot
 </code></pre>
-<p class="image-container"><img src="../../img/85b8fcc2d9e9bc0f.png"></p>
+<p class="image-container"><img src="../../img/de5cc2a494ed9f96.png"></p>
+<p class="image-container"><img src="../../img/e0bdf657749ab6fb.png"></p>
 <p>Copilotがコメントに 👀 で反応し、Cloud Agentのセッションが起動してコードの修正を行い、Pull Requestにコミットしてくれます。</p>
 <p class="image-container"><img src="../../img/37a8b12ca01474cd.png"></p>
 <p>Workflowの実行をApproveして、CIが通ることを確認しましょう。</p>
