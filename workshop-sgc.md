@@ -171,7 +171,7 @@ Duration: 5
 
 ![機能一覧の検討](github-copilot-workshop/img/8e24c2d7e6a91e1b.png)
 
-![機能洗い出しの例](github-copilot-workshop/img/20a6ec3e5b2f7c50.png)
+![](https://i.gyazo.com/54e54ce81a47eb8d1978299c0a55c27f.png)
 
 この内容もCopilotとのチャットを通して、改善していきましょう。内容が固まったら、アーキテクチャの時と同様にこの内容も `features.md` というファイルにまとめて保存しておきましょう。
 
@@ -203,10 +203,9 @@ Duration: 10
 実装を進めたいので、作業用のブランチを作成してください。ブランチ名は feature/pomodoro としてください。
 ```
 
-Default Approvalsでは、Copilotがコマンドの実行前に許可を求めることがあります。確認が表示されたら内容を確認し、問題がなければ "Allow" をクリックします。
+Copilotがコマンドの実行前に許可を求めることがあります。確認が表示されたら内容を確認し、問題がなければ "Allow Once" をクリックします。
 
-![](https://gyazo.com/ce7c1eb55cdf1b4bacfff866a869ec2a.png)
-
+![](https://i.gyazo.com/66cf78019f429f49c6a3059018aa3ef5.png)
 
 ### 2. プロジェクト構成の準備
 
@@ -228,20 +227,24 @@ plan.mdのステップ1を実装してください。その際、すでにこの
 2. **基本ファイル**：必要な基本ファイル（`main.go`、HTML テンプレート、CSS ファイルなど）が作成されているか
 3. **動作確認**：簡単な動作テストを行って、エラーが発生していないか
 
-動作確認環境はCopilotが自動的に開いてくれることもありますが、わからない場合は次のように聞いてみましょう。
+動作確認環境はCopilotが自動的に開こうとしてくれる場合もありますが、自動で起動されなかった場合は次のように聞いてみましょう。
 
 ```
 ブラウザで動作確認したいです。
 ```
 
-Copilotがlocalhostでアプリケーションを起動してくれます。Codespaces環境ではPort Forwarding機能を使って自動的に動作確認のための一時的なURLを生成してくれます。エディタ下部のアンテナアイコンからForwardingの状況を確認できます。
+Copilotがlocalhostでアプリケーションを起動してくれます。この時、以下のようなダイアログが表示されるので「ブラウザーで開く」を選択して下さい。
+
+![](https://i.gyazo.com/4aaa28ad98339785d715c95ada3ce288.png)
+
+Codespaces環境ではPort Forwarding機能を使って自動的に動作確認のための一時的なURLを生成してくれます。エディタ下部のアンテナアイコンからForwardingの状況を確認できます。
 
 ![](https://i.gyazo.com/7ba099e6ded9d393a99484a940a6491f.png)
 
 
 以下が、私の場合のステップ1の実装結果です。この段階でどのようなアプリケーションになっているかは人によって異なるでしょう。
 
-![](https://gyazo.com/75ccfc946247765cbab35a743bf4522e.png)
+![](https://i.gyazo.com/50a901e09543567f8bb32512f3ee196b.png)
 
 ## テストを書こう
 Duration: 5
