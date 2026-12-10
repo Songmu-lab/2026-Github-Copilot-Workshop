@@ -11,7 +11,7 @@ feedback link: https://example.com/feedback
 ## ワークショップについて
 Duration: 5
 
-GitHub Copilotワークショップへようこそ！このワークショップでは、GitHub Copilot を使ってコードの解説や改善を行う方法を学びます。
+GitHub Copilotワークショップへようこそ！このワークショップでは、GitHub Copilotを使って、アプリケーションの設計・計画から実装・テスト、Pull Requestでのレビューまでを体験します。
 GitHub Copilot Chat は Chat 体験を通じて AI との対話を行うことができます。 ぜひ、このワークショップを通じて GitHub Copilot の使い方を学んでみましょう。
 
 ![GitHub Copilot Logo](github-copilot-workshop/img/octocat_copilot.png)
@@ -64,7 +64,7 @@ Duration: 15
 ## ポモドーロタイマーを作ってみよう
 Duration: 5
 
-ここまでで、VS Code上で利用できるGitHub Copilotの基本的な使い方を学びました。次は、実際にアプリケーションを開発してみましょう。
+Codespacesで開発環境を準備できたら、ここからAgentモードを使って実際にアプリケーションを開発してみましょう。
 
 今回のハンズオンでは、ポモドーロタイマーアプリケーションを開発します。このアプリケーションは、作業時間と休憩時間を設定し、タイマーを管理する機能を持っています。
 
@@ -552,9 +552,9 @@ Duration: 5
 このワークショップでは以下のことを学びました：
 
 1. **GitHub Copilot の基本的な使い方**
-2. **エージェントモードでのコードの解説・改善**
+2. **Agentモードで設計・計画を立て、段階的に実装する方法**
 3. **AI をコントロールしながら実装するスペック駆動開発**
-4. **強力なモデルとツールを用いた AI 駆動開発**
+4. **Copilot Code ReviewとCloud Agentを活用したPull Requestのワークフロー**
 
 ### 次のステップ
 - 実際のプロジェクトでCopilotを活用してみる
