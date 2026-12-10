@@ -286,43 +286,6 @@ plan.mdのフェーズ2以降の内容をすべて実装してください。
 > また、与えた計画の内容が不十分だと期待する実装が得られません。それどころか、堂々巡りになってしまっていつまでも実装が完了せず、無駄にAIクレジットを消費してしまう可能性もあります。
 > Autopilotを使用する際には、プロンプトの内容や計画の内容を十分に吟味してから指示を出すことが重要です。
 
-## 次のタスクに向けた設定確認
-Duration: 5
-
-ここから先のステップでは、GitHub.com上でのCopilot機能やCloud Agentを使用します。そのために必要な設定がされているか念のため確認しましょう。
-
-### 1. Copilot 機能の有効化
-
-GitHubで利用可能なCopilot機能を有効化しましょう。
-
-1. GitHubの右上のプロフィールアイコンをクリック
-2. **Copilot settings** を選択
-
-![Copilot 設定](github-copilot-workshop/img/copilot-settings.png)
-
-以下の機能を有効化してください：
-
-- **Editor preview features** - エディタのプレビュー機能
-- **Copilot code review** - コードレビュー機能
-- **Copilot Cloud Agent** - 自律的なコーディングエージェント
-
-### 2. リポジトリの Issues と Actions を有効化
-
-> **⚠️ この手順は、Issues や Actions が無効になっているユーザーのみ対象です。** すでに有効になっている場合はスキップしてください。
-
-テンプレートから作成したリポジトリでは、デフォルトで Issues と Actions が無効になっている場合があります。後のステップで使用するため、無効になっている方は有効化しておきましょう。
-
-#### Issues の有効化
-
-1. 自分のリポジトリの **Settings** タブをクリック
-2. **General** セクションの **Features** を確認
-3. **Issues** にチェックを入れる
-
-#### Actions の有効化
-
-1. リポジトリの **Actions** タブをクリック
-2. 「I understand my workflows, go ahead and enable them」をクリックして有効化
-
 ## \[コラム\] Copilotを使いこなすコツ
 Duration: 5
 
