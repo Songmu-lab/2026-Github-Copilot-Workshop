@@ -39,11 +39,9 @@ Duration: 15
 
 ![Use this template ボタンをクリック](https://i.gyazo.com/bc084e956c20d85060a995582edaf515.png)
 
-3. リポジトリ作成画面で、リポジトリ名を入力し **Create repository** ボタンをクリック
+3. リポジトリ作成画面で、**Owner** に講師から案内された Organization を選び、**Repository name** に `workshop-{あなたのユーザー名}` と入力して **Create repository** ボタンをクリック（例: `workshop-johndoe`）
 
 ![Create repository ボタンをクリック](https://i.gyazo.com/9c6a2913bb74d51d8803bcb16b0d0246.png)
-
-本日利用するオーガニゼーション配下にリポジトリを作成してください。リポジトリ名は `workshop-{あなたのユーザー名}` などとしてください（例: `workshop-johndoe`）。
 
 テンプレートからの作成が完了すると、新しいリポジトリが作成されます。
 
