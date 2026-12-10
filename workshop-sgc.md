@@ -1,10 +1,9 @@
-author: Your Name
+author: Songmu
 summary: SGC GitHub Copilot ワークショップ
 id: github-copilot-workshop
 categories: AI, Development
 environments: Web
 status: Published
-feedback link: https://example.com/feedback
 
 # SGC GitHub Copilot ワークショップ
 
